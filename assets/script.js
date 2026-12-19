@@ -27,6 +27,13 @@ full.addEventListener('click', e => {
 addEventListener('resize', () => { if (zoom.open) fit(); });
 zoom.querySelector('button').addEventListener('click', () => zoom.close());
 
+document.querySelectorAll('.shots .wrap>div').forEach(row => {
+  const n = row.children.length, d = document.createElement('p');
+  d.className = 'dots'; d.setAttribute('aria-hidden', 'true'); d.innerHTML = '<i></i>'.repeat(n); row.after(d);
+  const upd = () => { const max = row.scrollWidth - row.clientWidth; const i = max > 0 ? Math.round(row.scrollLeft / max * (n - 1)) : 0; [...d.children].forEach((x, k) => x.classList.toggle('on', k === i)); };
+  row.addEventListener('scroll', upd, { passive: true }); upd();
+});
+
 const up = document.querySelector('.up');
 addEventListener('scroll', () => up.classList.toggle('on', scrollY > innerHeight), { passive: true });
 up.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
