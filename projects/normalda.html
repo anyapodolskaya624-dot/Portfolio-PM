@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NormalDa - Анна Подольская</title>
+<meta name="description" content="Платформа, которая приводит данные компаний к единому виду и помнит каждую правку">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../index.html"><b>Анна Подольская</b><span>Менеджер проектов</span></a>
+  <nav aria-label="Меню"><a href="../index.html#projects">Проекты</a><a href="../shemy.html">Схемы</a><a href="../index.html#about">Обо мне</a><a class="m" href="#contacts">Контакты</a></nav>
+  <a class="btn line small" href="../index.html#contacts">Связаться</a>
+</div></header>
+<main id="main">
+<section class="case-head"><div class="wrap"><p class="eyebrow"><a href="../index.html#projects">Проекты</a> / NormalDa</p><h1>Чистые данные с историей каждой правки</h1><p class="sub">Платформа принимает таблицы, запросы и базы данных, приводит записи к единому виду и показывает, что, где и почему изменилось.</p>
+<dl class="meta"><div><dt>Роль</dt><dd>Нормализация данных, продуктовая проработка, дорожная карта</dd></div><div><dt>Команда</dt><dd>Проект на двоих, тема двух магистерских дипломов</dd></div><div><dt>Статус</dt><dd>В разработке, прототип - 2027 год</dd></div><div><dt>Стек</dt><dd>PostgreSQL, Elasticsearch, Airflow, Docker</dd></div></dl></div></section>
+<section class="facts"><div class="wrap"><dl class="nums"><div><dt>10</dt><dd>типов данных описаны в карточках, в плане около 18</dd></div><div><dt>136</dt><dd>тестовых столбцов без уверенных ошибок в определении типа</dd></div><div><dt>29,5</dt><dd>недели вместо 42 - оценка потока работы после изменений</dd></div></dl></div></section>
+<section><div class="wrap two"><div><h2>Задача</h2><p>Телефон без кода, адрес в трех вариантах, ИНН с пробелом. Из-за этого не находятся клиенты, двоятся записи и врут отчеты. Облачные сервисы исправляют данные, но на их страницах не описаны журнал и отмена правок.</p></div><div><h2>Что сделала</h2><ul class="did"><li>Описала карточки типов: правила, примеры, проверка.</li><li>Сравнила три сервиса и нашла отличие: журнал и отмена правок.</li><li>Выделила сегменты и главный из них: торговля и услуги.</li><li>Построила дорожную карту до 2029 года: сначала журнал, потом отмена правок, потом установка у клиента.</li><li>Построила карту потока ценности и убрала лишние ожидания между этапами.</li></ul></div></div></section>
+<section><div class="wrap"><h2>Схемы</h2><div class="sheets"><figure class="sheet"><div class="pan"><button type="button" class="zoom" data-title="Устройство платформы" aria-label="Увеличить: Устройство платформы"><img src="../assets/schemes/normalda-moduli.svg" alt="Устройство платформы. Каждый модуль оставляет след в общем журнале" loading="lazy"></button></div><figcaption><b>Устройство платформы</b><span>Каждый модуль оставляет след в общем журнале</span></figcaption></figure><figure class="sheet"><div class="pan"><button type="button" class="zoom" data-title="Дорожная карта" aria-label="Увеличить: Дорожная карта"><img src="../assets/img/normalda-karta.png" alt="Дорожная карта. Что получит клиент и какие технологии для этого нужны" loading="lazy"></button></div><figcaption><b>Дорожная карта</b><span>Что получит клиент и какие технологии для этого нужны</span></figcaption></figure><figure class="sheet"><div class="pan"><button type="button" class="zoom" data-title="Радар технологий" aria-label="Увеличить: Радар технологий"><img src="../assets/img/normalda-radar.png" alt="Радар технологий. Что взять сейчас, а за чем наблюдать" loading="lazy"></button></div><figcaption><b>Радар технологий</b><span>Что взять сейчас, а за чем наблюдать</span></figcaption></figure><figure class="sheet"><div class="pan"><button type="button" class="zoom" data-title="Карта потока ценности: сейчас" aria-label="Увеличить: Карта потока ценности: сейчас"><img src="../assets/img/vsm-seychas.png" alt="Карта потока ценности: сейчас. 42 недели, из них 17 - ожидание" loading="lazy"></button></div><figcaption><b>Карта потока ценности: сейчас</b><span>42 недели, из них 17 - ожидание</span></figcaption></figure><figure class="sheet"><div class="pan"><button type="button" class="zoom" data-title="Карта потока ценности: после изменений" aria-label="Увеличить: Карта потока ценности: после изменений"><img src="../assets/img/vsm-budushchee.png" alt="Карта потока ценности: после изменений. 29,5 недели, ожидание вдвое меньше" loading="lazy"></button></div><figcaption><b>Карта потока ценности: после изменений</b><span>29,5 недели, ожидание вдвое меньше</span></figcaption></figure></div><div class="tbl"><h3>Пример обработки</h3><div class="scroll"><table><thead><tr><th>Поле</th><th>Было</th><th>Стало</th></tr></thead><tbody><tr><td>Телефон</td><td>89991234567</td><td>+7 (999) 123-45-67</td></tr><tr><td>ФИО</td><td>иВАНОВ иВАН иВАНОВИЧ</td><td>Иванов Иван Иванович</td></tr><tr><td>Адрес</td><td>мск ленина 5 кв 3</td><td>г. Москва, ул. Ленина, д. 5, кв. 3</td></tr><tr><td>Дата</td><td>5 марта 2024</td><td>05.03.2024</td></tr><tr><td>ИНН</td><td>77 01 234567</td><td>7701234567, ошибка в контрольной цифре</td></tr></tbody></table></div></div><p class="note">Тестовые столбцы созданы программой и содержат искусственные ошибки. На реальных данных проверка еще впереди. Сроки потока - оценка. Данные в примере вымышленные.</p></div></section>
+<nav class="next wrap" aria-label="Другие проекты"><a href="fulfilment.html"><span>Предыдущий</span>Фулфилмент</a><a href="sto-dney.html"><span>Следующий</span>Сто дней</a></nav>
+</main>
+<footer id="contacts"><div class="wrap">
+  <div><h2>Связаться</h2><p>Открыта к предложениям: полная занятость, Москва, гибрид.</p></div>
+  <div class="links"><a class="btn fill" href="https://t.me/AnnSten">Telegram @AnnSten</a><a class="btn line" href="mailto:annstennn@yandex.ru">annstennn@yandex.ru</a></div>
+</div></footer>
+<button type="button" class="up" aria-label="Наверх"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<dialog id="zoom" aria-label="Увеличенная схема"><div class="bar"><p></p><button type="button">Закрыть</button></div><div class="view"><img alt=""></div></dialog>
+<script src="../assets/script.js"></script>
+</body>
+</html>

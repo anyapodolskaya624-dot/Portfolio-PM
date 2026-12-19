@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 780" width="1240" height="780">
+<defs><marker id="arpd" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3b63"/></marker><marker id="dotpd" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7"><circle cx="5" cy="5" r="3.5" fill="#fff" stroke="#1f3b63" stroke-width="1.5"/></marker></defs>
+<rect width="1240" height="780" fill="#fff"/>
+<text x="620.0" y="18.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="620.0" dy="0.0">IDEF0. Декомпозиция A0</tspan></text>
+<rect x="170.0" y="120.0" width="160" height="92" fill="#e3edf9" stroke="#1f3b63" stroke-width="2.08"/>
+<text x="250.0" y="140.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="250.0" dy="0.0">Собрать и</tspan><tspan x="250.0" dy="19.2">подготовить</tspan><tspan x="250.0" dy="19.2">данные</tspan></text>
+<text x="324.0" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="324.0" dy="0.0">A1</tspan></text>
+<rect x="406.66666666666663" y="259.33333333333337" width="160" height="92" fill="#e3edf9" stroke="#1f3b63" stroke-width="2.08"/>
+<text x="486.7" y="270.5" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="486.7" dy="0.0">Обнаружить</tspan><tspan x="486.7" dy="19.2">аномалии и</tspan><tspan x="486.7" dy="19.2">спрогнозировать</tspan><tspan x="486.7" dy="19.2">отказ</tspan></text>
+<text x="560.7" y="341.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="560.7" dy="0.0">A2</tspan></text>
+<rect x="643.3333333333333" y="398.6666666666667" width="160" height="92" fill="#e3edf9" stroke="#1f3b63" stroke-width="2.08"/>
+<text x="723.3" y="419.5" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="723.3" dy="0.0">Проанализировать</tspan><tspan x="723.3" dy="19.2">обнаруженные</tspan><tspan x="723.3" dy="19.2">аномалии</tspan></text>
+<text x="797.3" y="480.7" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="797.3" dy="0.0">A3</tspan></text>
+<rect x="880.0" y="538.0" width="160" height="92" fill="#e3edf9" stroke="#1f3b63" stroke-width="2.08"/>
+<text x="960.0" y="558.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="960.0" dy="0.0">Сформировать</tspan><tspan x="960.0" dy="19.2">предложения</tspan><tspan x="960.0" dy="19.2">действий</tspan></text>
+<text x="1034.0" y="620.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="1034.0" dy="0.0">A4</tspan></text>
+<polyline points="330.0,166.0 354.0,166.0 354.0,296.1 406.7,296.1" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="362.0" y="228.9" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="362.0" dy="0.0">Очищенные данные и</tspan><tspan x="362.0" dy="16.8">признаки</tspan></text>
+<polyline points="566.7,305.3 590.7,305.3 590.7,435.5 643.3,435.5" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="598.7" y="368.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="598.7" dy="0.0">Оценки аномальности,</tspan><tspan x="598.7" dy="16.8">вероятность отказа</tspan></text>
+<polyline points="803.3,444.7 827.3,444.7 827.3,574.8 880.0,574.8" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="835.3" y="507.6" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="835.3" dy="0.0">Классифицированные</tspan><tspan x="835.3" dy="16.8">события и причины</tspan></text>
+<polyline points="20.0,138.0 170.0,138.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="24.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="24.0" dy="0.0">Показания датчиков</tspan></text>
+<polyline points="20.0,164.0 170.0,164.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="24.0" y="152.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="24.0" dy="0.0">Тип продукции</tspan></text>
+<polyline points="20.0,190.0 170.0,190.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="24.0" y="178.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="24.0" dy="0.0">История отказов</tspan></text>
+<polyline points="285.2,50.0 285.2,120.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="291.2" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="291.2" dy="0.0">Регламент сбора данных</tspan></text>
+<polyline points="521.9,50.0 521.9,259.3" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="527.9" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="527.9" dy="0.0">Метрики качества и пороги</tspan></text>
+<polyline points="758.5,50.0 758.5,398.7" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="764.5" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="764.5" dy="0.0">Технологический регламент</tspan></text>
+<polyline points="995.2,50.0 995.2,538.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="1001.2" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="1001.2" dy="0.0">Правила оповещения</tspan></text>
+<polyline points="566.7,277.7 1220.0,277.7" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="1216.0" y="256.3" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="1216.0" dy="0.0">Оповещения в реальном</tspan><tspan x="1216.0" dy="16.8">времени</tspan></text>
+<polyline points="1040.0,584.0 1220.0,584.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="1216.0" y="571.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="end" dominant-baseline="central" font-weight="normal" style=""><tspan x="1216.0" dy="0.0">Рекомендации и отчёты</tspan></text>
+<polyline points="242.0,758.0 242.0,212.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="248.0" y="746.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="248.0" dy="0.0">SCADA/MES, хранилище</tspan></text>
+<polyline points="478.7,758.0 478.7,351.3" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="484.7" y="746.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="484.7" dy="0.0">Low-code платформа ИАД</tspan></text>
+<polyline points="715.3,758.0 715.3,490.7" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="721.3" y="746.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="721.3" dy="0.0">Инженер по данным</tspan></text>
+<polyline points="952.0,758.0 952.0,630.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpd)"/>
+<text x="958.0" y="746.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style=""><tspan x="958.0" dy="0.0">Мастер, DataLens</tspan></text>
+<polyline points="1040.0,611.6 1056.0,611.6 1056.0,664.0 382.7,664.0 382.7,332.9 406.7,332.9" fill="none" stroke="#1f3b63" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#arpd)"/>
+<text x="711.3" y="677.0" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="711.3" dy="0.0">Подтверждённые события для дообучения модели</tspan></text>
+</svg>

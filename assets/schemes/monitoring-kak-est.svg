@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 644" width="1400" height="644">
+<defs><marker id="arpa" viewBox="0 0 10 10" refX="9.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3b63"/></marker><marker id="dotpa" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7"><circle cx="5" cy="5" r="3.5" fill="#fff" stroke="#1f3b63" stroke-width="1.5"/></marker></defs>
+<rect width="1400" height="644" fill="#fff"/>
+<text x="700.0" y="16.0" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="bold" style=""><tspan x="700.0" dy="0.0">Процесс контроля показателей оборудования «как есть» (AS-IS)</tspan></text>
+<rect x="4" y="34" width="1392" height="150" fill="#f6f9fd" stroke="#1f3b63" stroke-width="1.6"/>
+<rect x="4" y="34" width="46" height="150" fill="#c9dbf2" stroke="#1f3b63" stroke-width="1.6"/>
+<text transform="translate(27.0,109.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#10233d" text-anchor="middle" dominant-baseline="central">
+<tspan x="0" y="0.0">Станок и SCADA</tspan>
+</text>
+<rect x="4" y="184" width="1392" height="160" fill="#f6f9fd" stroke="#1f3b63" stroke-width="1.6"/>
+<rect x="4" y="184" width="46" height="160" fill="#c9dbf2" stroke="#1f3b63" stroke-width="1.6"/>
+<text transform="translate(27.0,264.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#10233d" text-anchor="middle" dominant-baseline="central">
+<tspan x="0" y="0.0">Оператор станка</tspan>
+</text>
+<rect x="4" y="344" width="1392" height="150" fill="#f6f9fd" stroke="#1f3b63" stroke-width="1.6"/>
+<rect x="4" y="344" width="46" height="150" fill="#c9dbf2" stroke="#1f3b63" stroke-width="1.6"/>
+<text transform="translate(27.0,419.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#10233d" text-anchor="middle" dominant-baseline="central">
+<tspan x="0" y="0.0">Мастер участка</tspan>
+</text>
+<rect x="4" y="494" width="1392" height="140" fill="#f6f9fd" stroke="#1f3b63" stroke-width="1.6"/>
+<rect x="4" y="494" width="46" height="140" fill="#c9dbf2" stroke="#1f3b63" stroke-width="1.6"/>
+<text transform="translate(27.0,564.0) rotate(-90)" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#10233d" text-anchor="middle" dominant-baseline="central">
+<tspan x="0" y="-9.2">Ремонтная</tspan>
+<tspan x="0" y="9.2">служба</tspan>
+</text>
+<polyline points="117.0,109.0 153.0,109.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="287.0,109.0 358.0,109.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="402.0,109.0 813.0,109.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="420.0" y="97.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="420.0" dy="0.0">да</tspan></text>
+<polyline points="380.0,131.0 380.0,221.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="388.0" y="180.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="388.0" dy="0.0">нет</tspan></text>
+<polyline points="447.0,264.0 523.0,264.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="567.0,264.0 623.0,264.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="575.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="575.0" dy="0.0">нет</tspan></text>
+<polyline points="757.0,264.0 813.0,264.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="762.0" y="248.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="762.0" dy="0.0">отказ</tspan></text>
+<polyline points="545.0,286.0 545.0,332.0 880.0,332.0 880.0,307.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="552.0" y="322.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="552.0" dy="0.0">да</tspan></text>
+<polyline points="880.0,152.0 880.0,221.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="947.0,264.0 1030.0,264.0 1030.0,376.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="1097.0,419.0 1153.0,419.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="1197.0,419.0 1232.0,419.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="1200.0" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="1200.0" dy="0.0">нет</tspan></text>
+<polyline points="1175.0,441.0 1175.0,521.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<text x="1183.0" y="488.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="start" dominant-baseline="central" font-weight="normal" style="font-style:italic;"><tspan x="1183.0" dy="0.0">да</tspan></text>
+<polyline points="1253.0,564.0 1323.0,564.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<polyline points="1310.0,462.0 1310.0,534.0 1340.0,534.0 1340.0,547.0" fill="none" stroke="#1f3b63" stroke-width="1.6" marker-end="url(#arpa)"/>
+<circle cx="100" cy="109.0" r="17" fill="#dff3e3" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="100.0" y="151.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="100.0" dy="0.0">Начало смены</tspan></text>
+<rect x="153.0" y="66.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="220.0" y="80.2" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="220.0" dy="0.0">Регистрация</tspan><tspan x="220.0" dy="19.2">показаний</tspan><tspan x="220.0" dy="19.2">датчиков на</tspan><tspan x="220.0" dy="19.2">панели HMI</tspan></text>
+<path d="M380,87.0 L402,109.0 L380,131.0 L358,109.0 z" fill="#fff4d6" stroke="#1f3b63" stroke-width="1.6"/><path d="M373,102.0 L387,116.0 M387,102.0 L373,116.0" stroke="#1f3b63" stroke-width="2.2"/>
+<text x="380.0" y="52.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="380.0" dy="0.0">Превышен</tspan><tspan x="380.0" dy="18.0">фиксированный порог?</tspan></text>
+<rect x="813.0" y="66.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="880.0" y="89.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="880.0" dy="0.0">Аварийный</tspan><tspan x="880.0" dy="19.2">сигнал на</tspan><tspan x="880.0" dy="19.2">панели</tspan></text>
+<rect x="313.0" y="221.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="380.0" y="235.2" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="380.0" dy="0.0">Визуальный</tspan><tspan x="380.0" dy="19.2">контроль</tspan><tspan x="380.0" dy="19.2">показаний при</tspan><tspan x="380.0" dy="19.2">обходе</tspan></text>
+<path d="M545,242.0 L567,264.0 L545,286.0 L523,264.0 z" fill="#fff4d6" stroke="#1f3b63" stroke-width="1.6"/><path d="M538,257.0 L552,271.0 M552,257.0 L538,271.0" stroke="#1f3b63" stroke-width="2.2"/>
+<text x="545.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="545.0" dy="0.0">Отклонение замечено?</tspan></text>
+<rect x="623.0" y="221.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="690.0" y="244.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="690.0" dy="0.0">Работа до</tspan><tspan x="690.0" dy="19.2">внезапного</tspan><tspan x="690.0" dy="19.2">отказа</tspan></text>
+<rect x="813.0" y="221.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="880.0" y="244.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="880.0" dy="0.0">Останов</tspan><tspan x="880.0" dy="19.2">станка, вызов</tspan><tspan x="880.0" dy="19.2">мастера</tspan></text>
+<rect x="963.0" y="376.0" width="134" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="1030.0" y="399.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="1030.0" dy="0.0">Осмотр и</tspan><tspan x="1030.0" dy="19.2">первичная</tspan><tspan x="1030.0" dy="19.2">диагностика</tspan></text>
+<path d="M1175,397.0 L1197,419.0 L1175,441.0 L1153,419.0 z" fill="#fff4d6" stroke="#1f3b63" stroke-width="1.6"/><path d="M1168,412.0 L1182,426.0 M1182,412.0 L1168,426.0" stroke="#1f3b63" stroke-width="2.2"/>
+<text x="1175.0" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="1175.0" dy="0.0">Нужен ремонт?</tspan></text>
+<rect x="1232.0" y="376.0" width="156" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="1310.0" y="399.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="1310.0" dy="0.0">Корректировка</tspan><tspan x="1310.0" dy="19.2">режима или замена</tspan><tspan x="1310.0" dy="19.2">инструмента</tspan></text>
+<rect x="1097.0" y="521.0" width="156" height="86" rx="9" fill="#e3edf9" stroke="#1f3b63" stroke-width="1.6"/>
+<text x="1175.0" y="544.8" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="1175.0" dy="0.0">Поиск причины,</tspan><tspan x="1175.0" dy="19.2">ремонт, запись в</tspan><tspan x="1175.0" dy="19.2">бумажный журнал</tspan></text>
+<circle cx="1340" cy="564.0" r="17" fill="#f9dede" stroke="#1f3b63" stroke-width="3.84"/>
+<text x="1340.0" y="606.0" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#10233d" text-anchor="middle" dominant-baseline="central" font-weight="normal" style=""><tspan x="1340.0" dy="0.0">Станок в работе</tspan></text>
+</svg>
